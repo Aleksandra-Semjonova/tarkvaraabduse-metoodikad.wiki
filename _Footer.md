@@ -1,6 +1,8 @@
-**# Waterfall**
+# Waterfall
 
 Waterfall on tuntud BungeeCord serveri teleportatsioonipaketi haru.
+
+![image](https://github.com/user-attachments/assets/7c4b4dfc-05e8-40d2-9adc-af3403ea2309)
 
 ## Waterfall keskendub kolmele peamisele valdkonnale:
 
@@ -11,12 +13,12 @@ Veeveejooksu arendusmudeli põhimõtted
 
 ## Veeveejooksu arendusmetoodika põhineb kaheksal peamisel põhimõttel:
 
-    Oluline on, et kõik tööetapid oleksid dokumenteeritud.
-    Järgmist etappi ei alustata enne, kui eelmine etapp on lõpetatud.
-   Etappide vahelejätmine on välistatud.
-    Kui tootenõuded muutuvad arendusprotsessi käigus, tuleb muuta TORi.
-  Midagi muutmiseks ei saa pöörduda tagasi eelmisse etappi.
-   Arendus toimub ühe ühise tootearendusprotsessi raames, iteratsioone ei ole.
-   Vigade avastamine ja parandamine toimub alles pärast arenduse lõpetamist testimise etapis.
-  Klient ei saa osaleda toote loomisel, välja arvatud TORi arendusetapis.
+1.    Oluline on, et kõik tööetapid oleksid dokumenteeritud.
+2.    Järgmist etappi ei alustata enne, kui eelmine etapp on lõpetatud.
+3.    Etappide vahelejätmine on välistatud.
+4.    Kui tootenõuded muutuvad arendusprotsessi käigus, tuleb muuta TORi.
+5.    Midagi muutmiseks ei saa pöörduda tagasi eelmisse etappi.
+6.    Arendus toimub ühe ühise tootearendusprotsessi raames, iteratsioone ei ole.
+7.    Vigade avastamine ja parandamine toimub alles pärast arenduse lõpetamist testimise etapis.
+8.    Klient ei saa osaleda toote loomisel, välja arvatud TORi arendusetapis.
 
