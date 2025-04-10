@@ -91,4 +91,21 @@ Veeveejooksu arendusmudeli põhimõtted
 7.    Vigade avastamine ja parandamine toimub alles pärast arenduse lõpetamist testimise etapis.
 8.    Klient ei saa osaleda toote loomisel, välja arvatud TORi arendusetapis.
 
+### Waterfall mudeli eelised:
+* Struktureeritud lähenemine: Kõik etapid on eelnevalt määratletud ja järgitakse kindlat plaani.
 
+* Selged tähtaegad ja etapid: Iga etapi eesmärgid on kindlaks määratud ja hõlpsasti jälgitavad.
+
+* Fikseeritud nõudmised: Sobib projektidele, kus nõudmised ei muutu.
+
+### Waterfall mudeli puudused:
+* Madala paindlikkusega: Kui vigu tuvastatakse hiljem, võib olla vajalik kogu protsessi uuesti läbi viia.
+
+* Kliendi tagasiside puudumine: Kasutaja tagasiside kaasatakse vaid alguses ja lõpus, mitte kogu protsessi vältel.
+
+* Testimine hilises faasis: Testimine toimub alles pärast koodimist, mis võib põhjustada hilisemaid probleemide lahendusi.
+
+**Kasutatavad tööriistad ja alternatiivid:**
+Waterfall projektide juhtimisel kasutatakse sageli Gantt-tabeleid, et jälgida igas etapis kuluvat aega ja tähtaegu. Alternatiivsed mudelid, nagu Agile või Spiraalmudel, pakuvad rohkem paindlikkust ja võimalust muudatusi teha kogu arendusprotsessi vältel.
+
+Waterfall mudelit kasutatakse endiselt reguleeritud tööstusharudes (nt tervishoid, kaitse) ning keerulistes ja hästi määratletud projektides.
