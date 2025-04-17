@@ -3,6 +3,9 @@
 ## Iterative Model
 The **Iterative Model** is a software development approach where the development process is divided into cycles (iterations). Each iteration is an additional step in which the software is improved and developed further. Each new iteration builds upon the feedback and test results from previous iterations to enhance the existing system.
 
+![image](https://github.com/user-attachments/assets/306f6ee2-58b1-4ba3-b1cf-0218ca477fab)
+
+
 * Key Features:
   * **Cyclic nature:** The development process occurs in cycles, where each new iteration is an improvement over the previous ones.
   * **Feedback integration:** At the end of each iteration, feedback is gathered, and changes or additions are made based on that feedback.
