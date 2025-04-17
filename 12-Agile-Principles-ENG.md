@@ -1,6 +1,5 @@
 # Agile Principles and VUCA
-
-## VUCA – an acronym that describes today’s complex business environment
+VUCA – an acronym that describes today’s complex business environment
 
 ### Volatility
 * Rapid and unpredictable changes
