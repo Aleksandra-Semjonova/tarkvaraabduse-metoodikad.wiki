@@ -1,4 +1,4 @@
-# Iteratiivne mudel / Inkrementaalne mudel  (inglise keeles)
+# Iteratiivne mudel / Inkrementaalne mudel
 ## Iteratiivne mudel
 **Iteratiivne mudel** on tarkvaraarenduse lähenemine, kus arendusprotsess jaguneb tsükliteks (iteratsioonideks). Iga iteratsioon on täiendav samm, mille käigus tarkvara täiustatakse ja arendatakse edasi. Iga uus iteratsioon põhineb eelmistelt iteratsioonidelt saadud tagasisidel ja testimistulemustel, et täiustada olemasolevat süsteemi.
 * Peamised omadused:
