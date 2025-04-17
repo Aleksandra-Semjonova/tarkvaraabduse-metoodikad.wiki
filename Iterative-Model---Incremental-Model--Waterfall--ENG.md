@@ -46,6 +46,8 @@ The **Iterative Model** is a software development approach where the development
   * **Small to medium-sized projects:** Ideal for projects where the final product is built from distinct, separately implemented parts.
   * **Need for fast market entry:** Allows quick market entry as parts of the product are ready independently and can be added quickly.
 
+***
+
 ## Waterfall
 
 Waterfall is a well-known branch of the BungeeCord server teleportation package.
