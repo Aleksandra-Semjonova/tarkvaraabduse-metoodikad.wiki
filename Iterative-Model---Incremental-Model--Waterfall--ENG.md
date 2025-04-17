@@ -1,4 +1,4 @@
-# Iterative Model / Incremental Model
+# Iterative Model / Incremental Model (inglise keeles)
 
 ## Iterative Model
 The **Iterative Model** is a software development approach where the development process is divided into cycles (iterations). Each iteration is an additional step in which the software is improved and developed further. Each new iteration builds upon the feedback and test results from previous iterations to enhance the existing system.
