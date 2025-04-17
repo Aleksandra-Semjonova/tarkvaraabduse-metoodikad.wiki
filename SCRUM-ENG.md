@@ -39,7 +39,7 @@ _____ is the central artifact in Scrum, listing all potential ideas, deliverable
 
 ---
 
-**Introduction to Agile Sprints**
+## **Introduction to Agile Sprints**
 
 **What is a Sprint?**
 
@@ -68,7 +68,7 @@ _____ is the central artifact in Scrum, listing all potential ideas, deliverable
 
 ---
 
-**Scrum Framework Truths**
+## **Scrum Framework Truths**
 
 Which of the following statements about Scrum are true?
 
@@ -79,7 +79,7 @@ Which of the following statements about Scrum are true?
 
 ---
 
-**Story Points**
+## **Story Points**
 
 Tasks are estimated in relative terms. It’s better to first estimate simpler tasks and then work out estimates for more complex ones. Teams that do similar tasks across projects can gather documentation on typical task estimates over time.
 
@@ -101,8 +101,8 @@ The most effective estimation method is **planning poker**.
 **Planning Poker Cards:**
 
 - Fibonacci numbers: 0, 1, 2, 3, 5, 8, 13, 20, 40, 100 (story points).
-  
-**Special Cards:**
+ 
+### **Special Cards:**
 
 - **Question mark (“?”)** – uncertainty in estimation.
 - **Infinity symbol (“∞”)** – task is too complex to estimate.
@@ -110,7 +110,7 @@ The most effective estimation method is **planning poker**.
 
 ---
 
-**Scrum's Cyclical Meetings**
+### **Scrum's Cyclical Meetings**
 
 1. **Sprint Planning:** The team defines what to work on and sets goals.
 2. **Daily Standup:** A 15-minute meeting where all members share progress and obstacles.
@@ -119,7 +119,7 @@ The most effective estimation method is **planning poker**.
 
 ---
 
-**Scrum Benefits and Agile Approach**
+## **Scrum Benefits and Agile Approach**
 
 - **Empirical learning and continuous improvement:** Scrum is based on the idea that the team doesn’t know everything from the start and improves by learning from experience.
 - **Short cycles and flexibility:** At the end of each Sprint, the team can take a new direction, adapting to changing environments and requirements.
@@ -127,18 +127,19 @@ The most effective estimation method is **planning poker**.
 
 ---
 
-**Scrum and the VUCA World**
+## **Scrum and the VUCA World**
 
 Scrum supports working in a VUCA (volatile, uncertain, complex, and ambiguous) world by offering:
 
 - **Clear roles and structured processes** to help teams stay focused in a dynamic environment.
 - **Continuous feedback** after each Sprint to help the team quickly adapt when changes in the environment or requirements occur.
 - **Iterative development** to reduce risks and address complex tasks step by step.
+
 ![image](https://github.com/user-attachments/assets/a412e549-a1e3-4575-9577-c6d0648a9eda)
 
 ---
 
-**Project Structure**
+## **Project Structure**
 
 **Scrum Roles:**
 
@@ -146,23 +147,10 @@ Scrum supports working in a VUCA (volatile, uncertain, complex, and ambiguous) w
 2. **Scrum Master:** Ensures the team follows the process and stays focused.
 3. **Development Team:** Codes and implements tasks, ensuring all strategies and activities are executed as planned.
 
----
 
-**Conclusion**
+## **Iterations and Discussion Points**
 
----
-
-**Practical Part**
-
-**Project Idea:**
-
-We are building a console game that simulates “The Purge,” where the player must make decisions to survive within a given time frame. The goal is survival by managing resources, avoiding threats, and making strategic choices. This project allows iterative development, adding new features step-by-step and discussing each iteration’s feedback.
-
----
-
-**Iterations and Discussion Points**
-
-**Sprint 1: Creating Basic Structure and Initial Data**
+### **Sprint 1: Creating Basic Structure and Initial Data**
 
 - **Goal:** Build the basic structure where the player has resources (food, energy) and a time limit to survive.
 
@@ -172,7 +160,7 @@ We are building a console game that simulates “The Purge,” where the player 
 
 ---
 
-**Sprint 2: Adding Threats and Choices**
+### **Sprint 2: Adding Threats and Choices**
 
 - **Goal:** Add choices and simulate random events, such as health reduction due to threats.
 
@@ -182,7 +170,7 @@ We are building a console game that simulates “The Purge,” where the player 
 
 ---
 
-**Sprint 3: Extending the Game and Refining Choices**
+### **Sprint 3: Extending the Game and Refining Choices**
 
 - **Goal:** Add more choices and time mechanics, defining game-ending conditions and adding resource management features.
 
