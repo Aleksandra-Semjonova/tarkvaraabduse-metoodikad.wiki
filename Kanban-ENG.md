@@ -1,4 +1,3 @@
-Here's a concise summary of the topic, translated into English:
 
 ---
 
